@@ -21,7 +21,7 @@ The topology consists of: **First Laptop (`Laptop0`) -> First Router (`R0`) -> S
   * **Second Laptop (`Laptop1`) IP:** `20.0.0.2` (with Default Gateway `20.0.0.1`).
 
 ### Topology Before Enabling Interfaces
-![topology](/assetstopology.png)
+![topology](assets/topology.png)
 
 ### Topology After Enabling Interfaces
 ![topology2](topology2/assets.png)

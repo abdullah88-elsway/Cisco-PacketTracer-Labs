@@ -33,7 +33,7 @@ The topology consists of: **First Laptop (`Laptop0`) -> First Router (`R0`) -> S
 I accessed `Laptop0`, assigned it the IP address `10.0.0.2`, and set its Default Gateway to `10.0.0.1` (the IP address of `R0`'s interface connected to it):
 
 * **IP Configuration:**
-![ip lap0](ip%20lap0/assets.png)
+![ip lap0](assets/ip%20lap0.png)
 
 * **Default Gateway Configuration:**
 ![DW lap0](DW%20lap0/assets.png)

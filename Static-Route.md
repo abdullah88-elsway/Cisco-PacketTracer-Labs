@@ -24,7 +24,7 @@ The topology consists of: **First Laptop (`Laptop0`) -> First Router (`R0`) -> S
 ![topology](assets/topology.png)
 
 ### Topology After Enabling Interfaces
-![topology2](topology2/assets.png)
+![topology2](assets/topology2.png)
 
 ---
 
@@ -36,7 +36,7 @@ I accessed `Laptop0`, assigned it the IP address `10.0.0.2`, and set its Default
 ![ip lap0](assets/ip%20lap0.png)
 
 * **Default Gateway Configuration:**
-![DW lap0](DW%20lap0/assets.png)
+![DW lap0](assets/DW%20lap0.png)
 
 ---
 
@@ -45,10 +45,10 @@ I accessed `Laptop0`, assigned it the IP address `10.0.0.2`, and set its Default
 I accessed `Laptop1`, assigned it the IP address `20.0.0.2`, and set its Default Gateway to `20.0.0.1` (the IP address of `R1`'s interface connected to it):
 
 * **IP Configuration:**
-![ip lap1](ip%20lap1/assets.png)
+![ip lap1](assets/ip%20lap1.png)
 
 * **Default Gateway Configuration:**
-![DW lap1](DW%20lap1/assets.png)
+![DW lap1](assets/DW%20lap1.png)
 
 ---
 
@@ -59,10 +59,10 @@ I accessed the CLI of `Router0`, changed its hostname to `R0`, and configured bo
 * Interface `gi0/1` was assigned `1.1.1.1` with Subnet Mask `255.255.255.252` (`/30`) and enabled using `no shutdown`.
 
 * **Configuring `gi0/0` on `R0`:**
-![R0 config gi0](R0%20config%20gi0/assets.png)
+![R0 config gi0](assets/R0%20config%20gi0.png)
 
 * **Configuring `gi0/1` on `R0`:**
-![R0 config gi1](R0%20config%20gi1/assets.png)
+![R0 config gi1](assets/R0%20config%20gi1.png)
 
 ---
 
@@ -73,10 +73,10 @@ I accessed the CLI of `Router1`, changed its hostname to `R1`, and configured bo
 * Interface `gi0/1` was assigned `20.0.0.1` with Subnet Mask `255.255.255.0` and enabled using `no shutdown`.
 
 * **Configuring `gi0/0` on `R1`:**
-![R1 config gi0](R1%20config%20gi0/assets.png)
+![R1 config gi0](assets/R1%20config%20gi0.png)
 
 * **Configuring `gi0/1` on `R1`:**
-![R1 config gi1](R1%20config%20gi1/assets.png)
+![R1 config gi1](assets/R1%20config%20gi1.png)
 
 ---
 
@@ -85,13 +85,13 @@ I accessed the CLI of `Router1`, changed its hostname to `R1`, and configured bo
 Before configuring static routes, I tested connectivity across the network:
 
 1. **Pinging the Default Gateway (`10.0.0.1`) from `Laptop0`:** The ping succeeded since both are in the same local network.
-![ping g0](ping%20g0/assets.png)
+![ping g0](assets/ping%20g0.png)
 
 2. **Pinging `R1` (`1.1.1.2`) from `R0`:** The ping succeeded with an 80% success rate (4 out of 5 packets), which is normal for the initial ARP resolution.
-![ping R1 gi0](ping%20R1%20gi0/assets.png)
+![ping R1 gi0](assets/ping%20R1%20gi0.png)
 
 3. **Pinging `Laptop1` (`20.0.0.2`) from `Laptop0` (`10.0.0.2`):** The ping failed with `Destination host unreachable` because `R0` does not yet have a route to the `20.0.0.0/24` network.
-![ping lap1 from lap0](ping%20lap1%20from%20lap0/assets.png)
+![ping lap1 from lap0](assets/ping%20lap1%20from%20lap0.png)
 
 ---
 

@@ -145,11 +145,5 @@ Laptop0 can now reach Laptop1 with 0% packet loss. The TTL value of 126 shows th
 - The next hop is the IP address of the neighboring router's interface.
 - Testing hop by hop helps locate where connectivity fails.
 
-## Lab File
 
-[Download the Packet Tracer file](assets//static%20route.pkt)
-
-## Tools Used
-
-- Cisco Packet Tracer
-- Cisco 2911 Routers
+                        ------------------------------------------------------------------------------------------

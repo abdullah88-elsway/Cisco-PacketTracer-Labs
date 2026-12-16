@@ -18,3 +18,5 @@ A simple Packet Tracer topology connecting two separate networks—**US** (works
 - **Serial (DCE/DTE):** Used when connecting WAN/router interfaces configured for serial links (if serial ports are used instead of Ethernet).
 
 > Note: This is an early draft of the topology (links are currently down/red as setup continues).
+
+#Think you
